@@ -2,14 +2,14 @@
 
 Scrape Capterra with a JSON API. This repo has working Python examples for DataGuru's Capterra scraper APIs: Capterra Software Details and Capterra Software Search.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0022 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0031 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## Capterra APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [Capterra Software Details](#capterra-software-details) | Get a software product's Capterra profile from its URL, including ratings and rating breakdown, review sentiment, pricing plans, pros and cons, features, integrations, alternatives, support and deployment options, reviewer demographics, FAQs and recent reviews. | $0.0022 | [https://dataguru.cc/apis/capterra-software-details/](https://dataguru.cc/apis/capterra-software-details/) |
-| [Capterra Software Search](#capterra-software-search) | Search Capterra by keyword or category URL and get the ranked software in the best matching category with ratings, review counts, rating breakdowns, vendors, descriptions, pricing and free trial flags, and related categories. | $0.0022 | [https://dataguru.cc/apis/capterra-software-search/](https://dataguru.cc/apis/capterra-software-search/) |
+| [Capterra Software Details](#capterra-software-details) | Get a software product's Capterra profile from its URL, including ratings and rating breakdown, review sentiment, pricing plans, pros and cons, features, integrations, alternatives, support and deployment options, reviewer demographics, FAQs and recent reviews. | $0.0031 | [https://dataguru.cc/apis/capterra-software-details/](https://dataguru.cc/apis/capterra-software-details/) |
+| [Capterra Software Search](#capterra-software-search) | Search Capterra by keyword or category URL and get the ranked software in the best matching category with ratings, review counts, rating breakdowns, vendors, descriptions, pricing and free trial flags, and related categories. | $0.0054 | [https://dataguru.cc/apis/capterra-software-search/](https://dataguru.cc/apis/capterra-software-search/) |
 
 ## Quick start
 
@@ -44,7 +44,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Get a software product's Capterra profile from its URL, including ratings and rating breakdown, review sentiment, pricing plans, pros and cons, features, integrations, alternatives, support and deployment options, reviewer demographics, FAQs and recent reviews.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/capterra/software/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0031 per successful request ($3.10 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/capterra-software-details/
 - Documentation: https://dataguru.cc/documentation/capterra-software-details/
@@ -446,7 +446,7 @@ Values are type placeholders from the API's published schema, not real data.
 Search Capterra by keyword or category URL and get the ranked software in the best matching category with ratings, review counts, rating breakdowns, vendors, descriptions, pricing and free trial flags, and related categories.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/capterra/software/search`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0054 per successful request ($5.40 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/capterra-software-search/
 - Documentation: https://dataguru.cc/documentation/capterra-software-search/

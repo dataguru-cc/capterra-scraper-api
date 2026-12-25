@@ -1,8 +1,8 @@
 """Capterra scraper API: Scrapy spider example.
 
 Runs DataGuru's Capterra APIs and prints the JSON they return:
-  - Capterra Software Details: $0.0022 per successful request ($2.20 per 1,000)
-  - Capterra Software Search: $0.0022 per successful request ($2.20 per 1,000)
+  - Capterra Software Details: $0.0031 per successful request ($3.10 per 1,000)
+  - Capterra Software Search: $0.0054 per successful request ($5.40 per 1,000)
 
 Setup:
     pip install -r requirements.txt
