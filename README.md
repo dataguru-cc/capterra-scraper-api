@@ -45,7 +45,7 @@ Get a software product's Capterra profile from its URL, including ratings and ra
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/capterra/software/details`
 - Price: $0.0031 per successful request ($3.10 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/capterra-software-details/
 - Documentation: https://dataguru.cc/documentation/capterra-software-details/
 
@@ -447,7 +447,7 @@ Search Capterra by keyword or category URL and get the ranked software in the be
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/capterra/software/search`
 - Price: $0.0054 per successful request ($5.40 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/capterra-software-search/
 - Documentation: https://dataguru.cc/documentation/capterra-software-search/
 
